@@ -4,3 +4,4 @@ description: "Organization-level community-health defaults for swift-ecma."
 
 readme:
   family: G
+layer: standards
